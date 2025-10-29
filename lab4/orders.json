@@ -1,0 +1,89 @@
+[
+  {
+    "order_id": "ONL001",
+    "customer": {
+      "name": "Герман Дюдин",
+      "email": "german@mail.ru",
+      "phone": "+7-800-555-35-35",
+      "address": {
+        "street": "ул. Кремлевская, д. 35",
+        "city": "Казань",
+        "postal_code": "125412",
+        "country": "Россия"
+      }
+    },
+    "order_date": "2025-10-29T23:49:30.400320",
+    "status": "Отменен",
+    "items": [
+      {
+        "product": "Ноутбук",
+        "price": 50000,
+        "quantity": 1
+      },
+      {
+        "product": "Мышь",
+        "price": 2000,
+        "quantity": 2
+      }
+    ],
+    "type": "OnlineOrder"
+  },
+  {
+    "order_id": "PHN001",
+    "customer": {
+      "name": "Герман Дюдин",
+      "email": "german@mail.ru",
+      "phone": "+7-800-555-35-35",
+      "address": {
+        "street": "ул. Кремлевская, д. 35",
+        "city": "Казань",
+        "postal_code": "125412",
+        "country": "Россия"
+      }
+    },
+    "order_date": "2025-10-29T23:49:30.400346",
+    "status": "Отменен",
+    "items": [
+      {
+        "product": "Смартфон",
+        "price": 30000,
+        "quantity": 1
+      },
+      {
+        "product": "Чехол",
+        "price": 1500,
+        "quantity": 1
+      }
+    ],
+    "type": "PhoneOrder"
+  },
+  {
+    "order_id": "STR001",
+    "customer": {
+      "name": "Герман Дюдин",
+      "email": "german@mail.ru",
+      "phone": "+7-800-555-35-35",
+      "address": {
+        "street": "ул. Кремлевская, д. 35",
+        "city": "Казань",
+        "postal_code": "125412",
+        "country": "Россия"
+      }
+    },
+    "order_date": "2025-10-29T23:49:30.400354",
+    "status": "Создан",
+    "items": [
+      {
+        "product": "Наушники",
+        "price": 8000,
+        "quantity": 1
+      },
+      {
+        "product": "Кабель",
+        "price": 500,
+        "quantity": 3
+      }
+    ],
+    "type": "StoreOrder"
+  }
+]
